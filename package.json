@@ -1,0 +1,42 @@
+{
+  "name": "schema-factory",
+  "version": "1.0.0",
+  "description": "A TypeScript library for inferring JSON schemas from document collections and extracting field values",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublish": "npm run clean && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "schema",
+    "inference",
+    "json",
+    "typescript",
+    "document",
+    "field-extraction"
+  ],
+  "author": "Wais Kamal",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/schema-factory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/schema-factory/issues"
+  },
+  "homepage": "https://github.com/yourusername/schema-factory#readme"
+}
